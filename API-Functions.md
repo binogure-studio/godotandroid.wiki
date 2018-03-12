@@ -1,7 +1,4 @@
-
-## Functions
-
-### Google
+# Google
 
 |name|parameters|return|description|
 |---|---|---|---|
@@ -19,7 +16,7 @@
 |`google_achievement_increment`|`String id, int amount`|`void`|Increment by `amount` the given achievement|
 |`google_achievement_show_list`||`void`|Show the achievement list|
 
-### Facebook
+# Facebook
 
 |name|parameters|return|description|
 |---|---|---|---|
@@ -29,7 +26,7 @@
 |`facebook_is_connected`||`boolean`|Return `true` if connected, `false` otherwise|
 |`facebook_share_link`|`String link, [String quote], [String hashtag]`|`void`|Share a link via facebook|
 
-### Firebase
+# Firebase
 
 |name|parameters|return|description|
 |---|---|---|---|
