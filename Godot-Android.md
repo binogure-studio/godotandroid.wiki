@@ -1,4 +1,4 @@
-### [Home](https://github.com/xsellier/godotandroid/wiki/Features)
+### [Features](https://github.com/xsellier/godotandroid/wiki/Features)
 
 ### Usage
   * [Firebase](https://github.com/xsellier/godotandroid/wiki/Firebase)
