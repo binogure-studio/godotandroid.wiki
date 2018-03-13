@@ -3,12 +3,12 @@
 Android services for Godot Engine 2.1, including:
 
 * Google play game service
-   * Authentication
+   * Authentication (linked account)
    * Leaderboards
    * Achievements
    * Snapshots
 * Facebook
-   * Authentication
+   * Authentication (linked account)
    * Share
 * Firebase
    * User details
