@@ -40,7 +40,7 @@
 |`firebase_analytics_join_group`|`String group`|`void`|Log event `join_group`|
 |`firebase_analytics_login`||`void`|Log event `login`|
 |`firebase_analytics_level_up`|`String name`|`void`|Log event `level_up`||
-|`firebase_analytics_post_score`|`int score`|`void`|Log event `post_score`||
+|`firebase_analytics_post_score`|`String level, int score`|`void`|Log event `post_score`||
 |`firebase_analytics_select_content`|`String name`|`void`|Log event `select_content`||
 |`firebase_analytics_share`||`void`|Log event `share`|
 |`firebase_invite`|`String message, String action_text, [String custom_image_uri], [String deep_link_uri]`|`void`|Send an application invitation (**WIP** on `deepLink`)|
