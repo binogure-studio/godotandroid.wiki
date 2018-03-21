@@ -1,3 +1,9 @@
+# Generic
+
+|name|parameters|return|description|
+|---|---|---|---|
+|`share`|`string message`|`void`|Share a message|
+
 # Google
 
 |name|parameters|return|description|
