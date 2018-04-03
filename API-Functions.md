@@ -2,7 +2,7 @@
 
 |name|parameters|return|description|
 |---|---|---|---|
-|`share`|`string message, [string imageUri]`|`void`|Share a message|
+|`share`|`string message`, `[string imageUri]`|`void`|Share a message|
 
 # Google
 
