@@ -31,7 +31,7 @@
 |`facebook_connect`||`void`|Connect to facebook|
 |`facebook_disconnect`||`void`|Disconnect from facebook|
 |`facebook_is_connected`||`boolean`|Return `true` if connected, `false` otherwise|
-|`facebook_share_link`|`String link, [String quote], [String hashtag]`|`void`|Share a link via facebook|
+|`facebook_share_link`|`String link, [String quote], [String hashtag], [String image_url]`|`void`|Share a link via facebook|
 
 # Firebase
 
