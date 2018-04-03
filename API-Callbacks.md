@@ -39,4 +39,4 @@
 |---|---|---|
 |`firebase_invite_success`|`String id`|Called once the application invitation has been sent|
 |`firebase_invite_failed`|`String message`|Called if it failed to send the application invitation|
-|`firebase_notification`|`String title, String body, String tag, String link, Dictionary payload`|Called when a push notification has been received|
+|`firebase_notification`|`String title, String body, Dictionary payload`|Called when a push notification has been received|
