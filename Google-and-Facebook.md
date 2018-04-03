@@ -6,5 +6,6 @@ Open `res/values/ids.xml`
 <resources>
 	<string name="facebook_app_id">[YOUR FACEBOOK APP ID HERE]</string>
 	<string name="google_play_app_id">[YOUR GOOGLE PLAY GAME APP ID HERE]</string>
+        <string name="application_id_file_provider">[YOUR APPLICATION ID HERE].fileprovider</string>
 </resources>
 ```
