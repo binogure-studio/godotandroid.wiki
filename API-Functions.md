@@ -2,7 +2,7 @@
 
 |name|parameters|return|description|
 |---|---|---|---|
-|`share`|`string message`, `[string imageUri]`|`void`|Share a message|
+|`share`|`string message`, `[string image_filename]`|`void`|Share a message. `image_filename` has to be placed in the `shared` directory.|
 |`get_shared_directory`||`String`|Return the shared directory inside the `file` directory for the application|
 
 # Google
