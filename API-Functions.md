@@ -50,3 +50,4 @@
 |`firebase_analytics_select_content`|`String name`|`void`|Log event `select_content`||
 |`firebase_analytics_share`||`void`|Log event `share`|
 |`firebase_invite`|`String message, String action_text, [String custom_image_uri], [String deep_link_uri]`|`void`|Send an application invitation (**WIP** on `deepLink`)|
+|`firebase_get_fcm`||`String`|Return the Firebase Cloud Message token (used to send cloud message to one device)|
