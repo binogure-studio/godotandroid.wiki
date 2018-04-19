@@ -10,6 +10,7 @@ Used tag for `adb log`:
 |Facebook share|FacebookShare|
 |Firebase current user|FirebaseCurrentUser|
 |Firebase current analytics|FirebaseCurrentAnalytics|
+|Firebase current authentication|FirebaseCurrentAuthentication|
 |Firebase current invite|FirebaseCurrentInvite|
 |Firebase current notification|FirebaseCurrentNotification|
 
