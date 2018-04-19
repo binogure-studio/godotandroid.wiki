@@ -38,6 +38,7 @@
 |name|parameters|return|description|
 |---|---|---|---|
 |`firebase_initialize`|`int instance_id`|`void`|Initialize firebase. Firebase callbacks will be done using the instance_id. |
+|`firebase_connect`|`void`|`void`|Connect to firebase anonymously.|
 |`firebase_get_user_details`||`String`|Return the current firebase user. Need to `parse_json` in order to exploit it.|
 |`firebase_analytics_log_event`|`String event_name, Dictionary params`|`void`|Log custom event|
 |`firebase_analytics_tutorial_begin`|`String name`|`void`|Log event `tutoriel_begin`|
