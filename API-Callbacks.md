@@ -38,5 +38,7 @@
 |name|parameters|description|
 |---|---|---|
 |`firebase_invite_success`|`String id`|Called once the application invitation has been sent|
+|`firebase_auth_connected`|`void`|Called once connected anonymously to firebase|
+|`firebase_auth_connect_failed`|`String message`|Called if it failed to connect to firebase anonymously|
 |`firebase_invite_failed`|`String message`|Called if it failed to send the application invitation|
 |`firebase_notification`|`String title, String body, Dictionary payload`|Called when a push notification has been received|
