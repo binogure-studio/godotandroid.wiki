@@ -2,6 +2,7 @@ Used tag for `adb log`:
 
 |Service|Tag|
 |---|---|
+|Godot generic|GodotShare|
 |Google achievements|GoogleAchievements|
 |Google authentication|GoogleAuthentication|
 |Google leaderboards|GoogleLeaderboard|
