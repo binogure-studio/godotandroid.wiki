@@ -1,3 +1,10 @@
+# Generic
+
+|name|parameters|description|
+|---|---|---|
+|`godot_share_success`|`void`|Called once the user has shared a message|
+|`godot_share_failed`|`String message`|Called if the share has failed|
+
 # Google
 
 |name|parameters|description|
