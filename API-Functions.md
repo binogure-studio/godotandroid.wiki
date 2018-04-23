@@ -2,8 +2,8 @@
 
 |name|parameters|return|description|
 |---|---|---|---|
-|`share`|`string message`, `[string image_filename]`|`void`|Share a message. `image_filename` has to be placed in the `shared` directory.|
-|`get_shared_directory`||`String`|Return the shared directory inside the `file` directory for the application|
+|`godot_share`|`string message`, `[string image_filename]`|`void`|Share a message. `image_filename` has to be placed in the `shared` directory.|
+|`godot_get_shared_directory`||`String`|Return the shared directory inside the `file` directory for the application|
 
 # Google
 
