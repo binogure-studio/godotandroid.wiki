@@ -4,6 +4,10 @@
 |---|---|---|---|
 |`godot_share`|`string message`, `[string image_filename]`|`void`|Share a message. `image_filename` has to be placed in the `shared` directory.|
 |`godot_get_shared_directory`||`String`|Return the shared directory inside the `file` directory for the application|
+|`godot_is_online`||`bool`|Return `true` if the network connection is active, `false` otherwise|
+|`godot_is_wifi_connected`||`bool`|Return `true` if the wifi is connected, `false` otherwise|
+|`godot_is_mobile_connected`||`bool`|Return `true` if the mobile data is connected, `false` otherwise|
+
 
 # Google
 
