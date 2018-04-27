@@ -19,11 +19,11 @@
 |`google_leaderboard_submitted`|`String id, int score`|Called once the leaderboard hs been updated|
 |`google_leaderboard_submit_failed`|`String message`|Called if the leaderboard has not been updated|
 |`google_leaderboard_load_top_scores_failed`|`String message`|Called if the top leaderboard has not been loaded|
-|`google_leaderboard_loaded_top_score`|`JSON scores`|Return the users' scores (rank:score, rank:name, rank:photo_path)|
+|`google_leaderboard_loaded_top_score`|`String scores`|Return the users' scores (Dictionary: rank:score, rank:name, rank:photo_path)|
 |`google_leaderboard_load_centered_scores_failed`|`String message`|Called if the centered leaderboard has not been loaded|
-|`google_leaderboard_loaded_centered_scores`|`JSON scores`|Return the users' scores (rank:score, rank:name, rank:photo_path)|
+|`google_leaderboard_loaded_centered_scores`|`String scores`|Return the users' scores (Dictionary: rank:score, rank:name, rank:photo_path)|
 |`google_leaderboard_load_score_failed`|`String message`|Called if the user's score has not been loaded|
-|`google_leaderboard_loaded_score`|`int score`|Return the user's score|
+|`google_leaderboard_loaded_score`|`int score, int rank`|Return the user's score and rank|
 |`google_leaderboard_showd`|`String id`|Called once the leaderboard has been showd|
 |`google_leaderboard_show_failed`|`String message`|Called if there is an issue when trying to show the leaderboard|
 |`google_leaderboard_showlisted`||Called once the leaderboards have been listed|
