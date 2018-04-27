@@ -18,6 +18,9 @@
 |`google_disconnect`||`void`|Disconnect from google play game service|
 |`google_is_connected`||`boolean`|Return `true` if connected, `false` otherwise|
 |`google_leaderboard_submit`|`String id, int score`|`void`|Submit a score to the given leaderboard|
+|`google_leaderboard_load_player_score`|`String id, [int timespan = TIME_SPAN_ALL_TIME]`|`void`|Load the score of the leaderboard id for the current user|
+|`google_leaderboard_load_top_scores`|`String id, [int timespan = TIME_SPAN_ALL_TIME, int max_results = 10, boolean force_reload = false`|`void`|Load top scores of the leaderboard id|
+|`google_leaderboard_load_player_centered_scores`|`String id, [int timespan = TIME_SPAN_ALL_TIME, int max_results = 10, boolean force_reload = false`|`void`|Load scores centered of the current user of the leaderboard id|
 |`google_leaderboard_show`|`String id`|`void`|Show the given leaderboard|
 |`google_leaderboard_showlist`||`void`|Show the leaderboards' list|
 |`google_snapshot_load`|`String name, int conflictResolutionPolicy`|`void`|Load the given snapshot. `godot_android` exposes the following values for the resolution policy `RESOLUTION_POLICY_HIGHEST_PROGRESS`, `RESOLUTION_POLICY_LAST_KNOWN_GOOD`, `RESOLUTION_POLICY_LONGEST_PLAYTIME`, `RESOLUTION_POLICY_MANUAL`, `RESOLUTION_POLICY_MOST_RECENTLY_MODIFIED`|
