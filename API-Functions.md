@@ -18,6 +18,7 @@
 |`google_disconnect`||`void`|Disconnect from google play game service|
 |`google_is_connected`||`boolean`|Return `true` if connected, `false` otherwise|
 |`google_leaderboard_submit`|`String id, int score`|`void`|Submit a score to the given leaderboard|
+|`get_google_leaderboard_timespan`||`Dictionary`|Return the values of `LeaderboardVariant`|
 |`google_leaderboard_load_player_score`|`String id, [int timespan = TIME_SPAN_ALL_TIME]`|`void`|Load the score of the leaderboard id for the current user|
 |`google_leaderboard_load_top_scores`|`String id, [int timespan = TIME_SPAN_ALL_TIME, int max_results = 10, boolean force_reload = false`|`void`|Load top scores of the leaderboard id|
 |`google_leaderboard_load_player_centered_scores`|`String id, [int timespan = TIME_SPAN_ALL_TIME, int max_results = 10, boolean force_reload = false`|`void`|Load scores centered of the current user of the leaderboard id|
