@@ -4,11 +4,13 @@
 |---|---|---|
 |`godot_share_success`|`void`|Called once the user has shared a message|
 |`godot_share_failed`|`String message`|Called if the share has failed|
+|`godot_android_initialized`||Called once initialized|
 
 # Google
 
 |name|parameters|description|
 |---|---|---|
+|`google_initialized`||Called once initialized|
 |`google_auth_connected`|`String username`|Called once connected to google play game service. username might be empty (not null)|
 |`google_auth_disconnected`||Called once disconnected|
 |`google_auth_connect_failed`|`String message`|Called when connection has failed. `message` is the reason of the failure|
@@ -37,6 +39,7 @@
 
 |name|parameters|description|
 |---|---|---|
+|`facebook_initialized`||Called once initialized|
 |`facebook_auth_connected`|`String username`|Called once connected to google play game service. username might be empty (not null)|
 |`facebook_auth_disconnected`||Called once disconnected|
 |`facebook_auth_disconnect_failed`|`String message`|Called if it failed to disconnect|
@@ -50,6 +53,7 @@
 
 |name|parameters|description|
 |---|---|---|
+|`firebase_initialized`||Called once initialized|
 |`firebase_invite_success`|`String id`|Called once the application invitation has been sent|
 |`firebase_auth_connected`|`void`|Called once connected anonymously to firebase|
 |`firebase_auth_connect_failed`|`String message`|Called if it failed to connect to firebase anonymously|
