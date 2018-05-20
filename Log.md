@@ -8,8 +8,6 @@ Used tag for `adb log`:
 |Google authentication|GoogleAuthentication|
 |Google leaderboards|GoogleLeaderboard|
 |Google snapshot|GoogleSnapshot|
-|Facebook authentication|FacebookAuthentication|
-|Facebook share|FacebookShare|
 |Firebase current user|FirebaseCurrentUser|
 |Firebase current analytics|FirebaseCurrentAnalytics|
 |Firebase current authentication|FirebaseCurrentAuthentication|
