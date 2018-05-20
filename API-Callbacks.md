@@ -35,20 +35,6 @@
 |`google_snapshot_saved`||Called once the snapshot has been saved|
 |`google_snapshot_save_failed`|`String message`|Called if it failed to save the snapshot|
 
-# Facebook
-
-|name|parameters|description|
-|---|---|---|
-|`facebook_initialized`||Called once initialized|
-|`facebook_auth_connected`|`String username`|Called once connected to google play game service. username might be empty (not null)|
-|`facebook_auth_disconnected`||Called once disconnected|
-|`facebook_auth_disconnect_failed`|`String message`|Called if it failed to disconnect|
-|`facebook_auth_connect_failed`|`String message`|Called when connection has failed. `message` is the reason of the failure|
-|`facebook_auth_connect_cancelled`||Called if the user has cancelled the login|
-|`facebook_share_success`||Called once link has been shared|
-|`facebook_share_cancelled`||Called if share has been cancelled|
-|`facebook_share_failed`|`String message`|Called if share has failed|
-
 # Firebase
 
 |name|parameters|description|
