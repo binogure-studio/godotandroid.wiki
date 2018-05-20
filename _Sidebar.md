@@ -3,7 +3,7 @@
 
 ### Usage
   * [Firebase](https://github.com/xsellier/godotandroid/wiki/Firebase)
-  * [Google and Facebook](https://github.com/xsellier/godotandroid/wiki/Google-and-Facebook)
+  * [Google](https://github.com/xsellier/godotandroid/wiki/Google-and-Facebook)
   * [Compile](https://github.com/xsellier/godotandroid/wiki/Compile)
   * [Godot Engine settings](https://github.com/xsellier/godotandroid/wiki/Godot-Engine-settings)
 
