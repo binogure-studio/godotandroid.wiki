@@ -31,16 +31,6 @@
 |`google_achievement_increment`|`String id, int amount`|`void`|Increment by `amount` the given achievement|
 |`google_achievement_show_list`||`void`|Show the achievement list|
 
-# Facebook
-
-|name|parameters|return|description|
-|---|---|---|---|
-|`facebook_initialize`|`int instance_id`|`void`|Initialize and connect to facebook automatically. Facebook callbacks will be done using the instance_id. |
-|`facebook_connect`||`void`|Connect to facebook|
-|`facebook_disconnect`||`void`|Disconnect from facebook|
-|`facebook_is_connected`||`boolean`|Return `true` if connected, `false` otherwise|
-|`facebook_share_link`|`String link, [String quote], [String hashtag], [String image_url]`|`void`|Share a link via facebook|
-
 # Firebase
 
 |name|parameters|return|description|
