@@ -39,7 +39,6 @@
 
 |name|parameters|description|
 |---|---|---|
-|`firebase_analytics_initialized`||Called once initialized|
 |`firebase_initialized`||Called once initialized|
 |`firebase_invite_success`|`String id`|Called once the application invitation has been sent|
 |`firebase_auth_connected`|`void`|Called once connected anonymously to firebase|
